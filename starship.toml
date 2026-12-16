@@ -30,25 +30,24 @@ $time\
 [ ](fg:color_time)\
 $line_break$character"""
 
-palette = 'everforest_dark_hard'
+palette = 'gruvbox_dark_hard'
 
-[palettes.everforest_dark_hard]
-# Everforest Dark (hard), sainnhe/everforest
-color_user = '#A7C080'      # green
-color_on_accent = '#272E33' # bg0
-color_dir = '#414B50'       # bg3
-color_fg_light = '#D3C6AA'  # fg
-color_git = '#83C092'       # aqua
-color_fg_dark = '#272E33'   # bg0
-color_lang = '#374145'      # bg2
-color_fg0 = '#D3C6AA'       # fg
-color_tools = '#2E383C'     # bg1
-color_time = '#1E2326'      # bg_dim
-color_grey = '#9DA9A0'      # grey2
-color_green = '#A7C080'
-color_red = '#E67E80'
-color_purple = '#D699B6'
-color_yellow = '#DBBC7F'
+[palettes.gruvbox_dark_hard]
+# Gruvbox Dark Hard, morhetz/gruvbox
+color_user = '#FE8019'      # bright orange
+color_on_accent = '#1D2021' # bg0_h
+color_dir = '#D79921'       # yellow
+color_git = '#689D6A'       # aqua
+color_fg_dark = '#1D2021'   # bg0_h
+color_lang = '#504945'      # bg2
+color_fg0 = '#EBDBB2'       # fg
+color_tools = '#3C3836'     # bg1
+color_time = '#32302F'      # bg0_s
+color_grey = '#A89984'      # fg4
+color_green = '#B8BB26'
+color_red = '#FB4934'
+color_purple = '#D3869B'
+color_yellow = '#FABD2F'
 
 [os]
 disabled = false
@@ -85,7 +84,7 @@ style_root = "bg:color_user fg:color_on_accent"
 format = '[ $user ]($style)'
 
 [directory]
-style = "fg:color_fg_light bg:color_dir"
+style = "fg:color_fg_dark bg:color_dir"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
