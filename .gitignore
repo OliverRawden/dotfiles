@@ -36,3 +36,8 @@ opencode/service.json
 opencode/*.backup
 zsh/.zcompcache/
 flutter/
+
+# Added 16/12/2026: keep personal network details out of this public repo
+certs/
+cctld/config
+*.ayu-backup

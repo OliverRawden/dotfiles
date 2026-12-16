@@ -9,6 +9,22 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "use_display_p3": true,
+  "agent_ui_font_family": "SF Pro",
+  "agent_ui_font_size": 15.0,
+  "ui_font_weight": 350.0,
+  "buffer_line_height": "comfortable",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "context_servers": {
+    "Tick Tick": {
+      "enabled": true,
+      "url": "https://mcp.ticktick.com"
+    }
+  },
   "agent": {
     "default_model": {
       "provider": "ollama",
@@ -26,8 +42,8 @@
       "type": "registry"
     }
   },
-  "ui_font_family": "SF Pro",
-  "buffer_font_family": "Hack Nerd Font",
+  "ui_font_family": "Nothing Font (5x7)",
+  "buffer_font_family": "Hack Nerd Font Mono",
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
@@ -38,12 +54,12 @@
   },
   "vim_mode": true,
   "base_keymap": "JetBrains",
-  "ui_font_size": 16,
-  "buffer_font_size": 14.0,
+  "ui_font_size": 15.0,
+  "buffer_font_size": 13.0,
   "theme": {
     "mode": "system",
     "light": "Ayu Light",
-    "dark": "Ayu Dark"
+    "dark": "Gruvbox Dark Hard"
   },
 
   // --- Java / Maven / Gradle -------------------------------------------------
