@@ -30,28 +30,29 @@ $time\
 [ ](fg:color_time)\
 $line_break$character"""
 
-palette = 'everforest_grey'
+palette = 'everforest_dark'
 
-[palettes.everforest_grey]
-color_user = '#C8323A'
-color_on_red = '#F4F1EA'
-color_dir = '#454B48'
-color_fg_light = '#E6E2D6'
-color_git = '#A7C080'
-color_fg_dark = '#1E2326'
-color_lang = '#323735'
-color_fg0 = '#D3C6AA'
-color_tools = '#272B29'
-color_time = '#1E2120'
-color_grey = '#9DA9A0'
+[palettes.everforest_dark]
+# Everforest Dark (medium), sainnhe/everforest
+color_user = '#A7C080'      # green
+color_on_accent = '#2D353B' # bg0
+color_dir = '#475258'       # bg3
+color_fg_light = '#D3C6AA'  # fg
+color_git = '#83C092'       # aqua
+color_fg_dark = '#2D353B'   # bg0
+color_lang = '#3D484D'      # bg2
+color_fg0 = '#D3C6AA'       # fg
+color_tools = '#343F44'     # bg1
+color_time = '#232A2E'      # bg_dim
+color_grey = '#9DA9A0'      # grey2
 color_green = '#A7C080'
-color_red = '#E5484D'
+color_red = '#E67E80'
 color_purple = '#D699B6'
 color_yellow = '#DBBC7F'
 
 [os]
 disabled = false
-style = "bg:color_user fg:color_on_red"
+style = "bg:color_user fg:color_on_accent"
 
 [os.symbols]
 Windows = "󰍲"
@@ -79,8 +80,8 @@ Pop = ""
 
 [username]
 show_always = true
-style_user = "bg:color_user fg:color_on_red"
-style_root = "bg:color_user fg:color_on_red"
+style_user = "bg:color_user fg:color_on_accent"
+style_root = "bg:color_user fg:color_on_accent"
 format = '[ $user ]($style)'
 
 [directory]
@@ -163,15 +164,15 @@ format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 [docker_context]
 symbol = ""
 style = "bg:color_tools"
-format = '[[ $symbol( $context) ](fg:color_grey bg:color_tools)]($style)'
+format = '[[ $symbol( $context) ](fg:color_fg0 bg:color_tools)]($style)'
 
 [conda]
 style = "bg:color_tools"
-format = '[[ $symbol( $environment) ](fg:color_grey bg:color_tools)]($style)'
+format = '[[ $symbol( $environment) ](fg:color_fg0 bg:color_tools)]($style)'
 
 [pixi]
 style = "bg:color_tools"
-format = '[[ $symbol( $version)( $environment) ](fg:color_grey bg:color_tools)]($style)'
+format = '[[ $symbol( $version)( $environment) ](fg:color_fg0 bg:color_tools)]($style)'
 
 [time]
 disabled = false

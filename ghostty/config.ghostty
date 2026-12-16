@@ -3,29 +3,8 @@
 #  Apearance
 # -----------------
 
-# Color Scheme (Everforest grey, Nothing red)
-background = #161817
-foreground = #D3C6AA
-cursor-color = #E5484D
-cursor-text = #161817
-selection-background = #3A403D
-selection-foreground = #EDE6D6
-palette = 0=#2A2E2C
-palette = 1=#E5484D
-palette = 2=#A7C080
-palette = 3=#DBBC7F
-palette = 4=#7FBBB3
-palette = 5=#D699B6
-palette = 6=#83C092
-palette = 7=#D3C6AA
-palette = 8=#757D7A
-palette = 9=#F0656A
-palette = 10=#B8CF93
-palette = 11=#E5CA92
-palette = 12=#93C9C1
-palette = 13=#E0ABC4
-palette = 14=#97CEA4
-palette = 15=#EDE6D6
+# Color Scheme (Everforest Dark, see themes/everforest-dark)
+theme = everforest-dark
 
 # Font
 font-family = "Hack Nerd Font Mono"
