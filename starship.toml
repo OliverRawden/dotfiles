@@ -1,15 +1,15 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 format = """
-[](color_orange)\
+[](color_user)\
 $os\
 $username\
-[](bg:color_yellow fg:color_orange)\
+[](bg:color_dir fg:color_user)\
 $directory\
-[](fg:color_yellow bg:color_aqua)\
+[](fg:color_dir bg:color_git)\
 $git_branch\
 $git_status\
-[](fg:color_aqua bg:color_blue)\
+[](fg:color_git bg:color_lang)\
 $c\
 $cpp\
 $rust\
@@ -21,33 +21,37 @@ $java\
 $kotlin\
 $haskell\
 $python\
-[](fg:color_blue bg:color_bg3)\
+[](fg:color_lang bg:color_tools)\
 $docker_context\
 $conda\
 $pixi\
-[](fg:color_bg3 bg:color_bg1)\
+[](fg:color_tools bg:color_time)\
 $time\
-[ ](fg:color_bg1)\
+[ ](fg:color_time)\
 $line_break$character"""
 
-palette = 'ayu_mirage'
+palette = 'everforest_grey'
 
-[palettes.ayu_mirage]
-color_fg0 = '#BFBDB6'
-color_fg_dark = '#1A1C23'
-color_bg1 = '#1A1F29'
-color_bg3 = '#1F2430'
-color_blue = '#59C2FF'
-color_aqua = '#95E6CB'
-color_green = '#AAD94C'
-color_orange = '#FF8F40'
-color_purple = '#D2A6FF'
-color_red = '#F07178'
-color_yellow = '#FFB454'
+[palettes.everforest_grey]
+color_user = '#C8323A'
+color_on_red = '#F4F1EA'
+color_dir = '#454B48'
+color_fg_light = '#E6E2D6'
+color_git = '#A7C080'
+color_fg_dark = '#1E2326'
+color_lang = '#323735'
+color_fg0 = '#D3C6AA'
+color_tools = '#272B29'
+color_time = '#1E2120'
+color_grey = '#9DA9A0'
+color_green = '#A7C080'
+color_red = '#E5484D'
+color_purple = '#D699B6'
+color_yellow = '#DBBC7F'
 
 [os]
 disabled = false
-style = "bg:color_orange fg:color_fg_dark"
+style = "bg:color_user fg:color_on_red"
 
 [os.symbols]
 Windows = "󰍲"
@@ -75,12 +79,12 @@ Pop = ""
 
 [username]
 show_always = true
-style_user = "bg:color_orange fg:color_fg_dark"
-style_root = "bg:color_orange fg:color_fg_dark"
+style_user = "bg:color_user fg:color_on_red"
+style_root = "bg:color_user fg:color_on_red"
 format = '[ $user ]($style)'
 
 [directory]
-style = "fg:color_fg_dark bg:color_yellow"
+style = "fg:color_fg_light bg:color_dir"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
@@ -94,86 +98,86 @@ truncation_symbol = "…/"
 
 [git_branch]
 symbol = ""
-style = "bg:color_aqua"
-format = '[[ $symbol $branch ](fg:color_fg0 bg:color_aqua)]($style)'
+style = "bg:color_git"
+format = '[[ $symbol $branch ](fg:color_fg_dark bg:color_git)]($style)'
 
 [git_status]
-style = "bg:color_aqua"
-format = '[[($all_status$ahead_behind )](fg:color_fg0 bg:color_aqua)]($style)'
+style = "bg:color_git"
+format = '[[($all_status$ahead_behind )](fg:color_fg_dark bg:color_git)]($style)'
 
 [nodejs]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [bun]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [c]
 symbol = " "
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [cpp]
 symbol = " "
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [rust]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [golang]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [php]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [java]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [kotlin]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [haskell]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [python]
 symbol = ""
-style = "bg:color_blue"
-format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_blue)]($style)'
+style = "bg:color_lang"
+format = '[[ $symbol( $version) ](fg:color_fg0 bg:color_lang)]($style)'
 
 [docker_context]
 symbol = ""
-style = "bg:color_bg3"
-format = '[[ $symbol( $context) ](fg:#5A6378 bg:color_bg3)]($style)'
+style = "bg:color_tools"
+format = '[[ $symbol( $context) ](fg:color_grey bg:color_tools)]($style)'
 
 [conda]
-style = "bg:color_bg3"
-format = '[[ $symbol( $environment) ](fg:#5A6378 bg:color_bg3)]($style)'
+style = "bg:color_tools"
+format = '[[ $symbol( $environment) ](fg:color_grey bg:color_tools)]($style)'
 
 [pixi]
-style = "bg:color_bg3"
-format = '[[ $symbol( $version)( $environment) ](fg:color_fg0 bg:color_bg3)]($style)'
+style = "bg:color_tools"
+format = '[[ $symbol( $version)( $environment) ](fg:color_grey bg:color_tools)]($style)'
 
 [time]
 disabled = false
 time_format = "%R"
-style = "bg:color_bg1"
-format = '[[  $time ](fg:color_fg0 bg:color_bg1)]($style)'
+style = "bg:color_time"
+format = '[[  $time ](fg:color_grey bg:color_time)]($style)'
 
 [line_break]
 disabled = false
