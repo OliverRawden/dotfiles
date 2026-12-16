@@ -1,11 +1,12 @@
 # Gruvbox Dark Hard for Ghostty
 # Palette from morhetz/gruvbox. Normal and bright slots both use Gruvbox's
 # bright tones, as the Gruvbox dark theme does for text, so nothing is dim.
+# Background darkened from Gruvbox's #1D2021 to #141617 for the glass effect.
 # Apply with: theme = gruvbox-dark-hard
-background = #1D2021
+background = #141617
 foreground = #EBDBB2
 cursor-color = #EBDBB2
-cursor-text = #1D2021
+cursor-text = #141617
 selection-background = #504945
 selection-foreground = #EBDBB2
 
