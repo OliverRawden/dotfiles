@@ -17,7 +17,7 @@ cursor-click-to-move = true
 mouse-hide-while-typing = true
 
 # Window
-background-opacity = 0.92
+background-opacity = 0.85
 background-blur = macos-glass-regular
 unfocused-split-opacity = 0.45
 

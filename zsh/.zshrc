@@ -126,4 +126,4 @@ lima-x11() {
 
 
 # Command-line colours. Must stay last: the highlighter wraps the line editor.
-[ -f "$ZDOTDIR/ayu-mirage.zsh" ] && source "$ZDOTDIR/ayu-mirage.zsh"
+[ -f "$ZDOTDIR/gruvbox-dark-hard.zsh" ] && source "$ZDOTDIR/gruvbox-dark-hard.zsh"
