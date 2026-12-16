@@ -1,0 +1,25 @@
+# Everforest Dark (hard, darkest background) for Ghostty
+# Palette from sainnhe/everforest. Apply with: theme = everforest-dark-hard
+background = #1E2326
+foreground = #D3C6AA
+cursor-color = #D3C6AA
+cursor-text = #1E2326
+selection-background = #414B50
+selection-foreground = #D3C6AA
+
+palette = 0=#414B50
+palette = 1=#E67E80
+palette = 2=#A7C080
+palette = 3=#DBBC7F
+palette = 4=#7FBBB3
+palette = 5=#D699B6
+palette = 6=#83C092
+palette = 7=#D3C6AA
+palette = 8=#859289
+palette = 9=#E67E80
+palette = 10=#A7C080
+palette = 11=#DBBC7F
+palette = 12=#7FBBB3
+palette = 13=#D699B6
+palette = 14=#83C092
+palette = 15=#9DA9A0

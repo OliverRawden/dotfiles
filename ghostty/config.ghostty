@@ -3,8 +3,8 @@
 #  Apearance
 # -----------------
 
-# Color Scheme (Everforest Dark, see themes/everforest-dark)
-theme = everforest-dark
+# Color Scheme (Everforest Dark Hard; switch back with theme = everforest-dark)
+theme = everforest-dark-hard
 
 # Font
 font-family = "Hack Nerd Font Mono"
@@ -17,7 +17,7 @@ cursor-click-to-move = true
 mouse-hide-while-typing = true
 
 # Window
-background-opacity = 0.8
+background-opacity = 0.92
 background-blur = macos-glass-regular
 unfocused-split-opacity = 0.45
 

@@ -30,20 +30,20 @@ $time\
 [ ](fg:color_time)\
 $line_break$character"""
 
-palette = 'everforest_dark'
+palette = 'everforest_dark_hard'
 
-[palettes.everforest_dark]
-# Everforest Dark (medium), sainnhe/everforest
+[palettes.everforest_dark_hard]
+# Everforest Dark (hard), sainnhe/everforest
 color_user = '#A7C080'      # green
-color_on_accent = '#2D353B' # bg0
-color_dir = '#475258'       # bg3
+color_on_accent = '#272E33' # bg0
+color_dir = '#414B50'       # bg3
 color_fg_light = '#D3C6AA'  # fg
 color_git = '#83C092'       # aqua
-color_fg_dark = '#2D353B'   # bg0
-color_lang = '#3D484D'      # bg2
+color_fg_dark = '#272E33'   # bg0
+color_lang = '#374145'      # bg2
 color_fg0 = '#D3C6AA'       # fg
-color_tools = '#343F44'     # bg1
-color_time = '#232A2E'      # bg_dim
+color_tools = '#2E383C'     # bg1
+color_time = '#1E2326'      # bg_dim
 color_grey = '#9DA9A0'      # grey2
 color_green = '#A7C080'
 color_red = '#E67E80'
