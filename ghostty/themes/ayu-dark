@@ -1,0 +1,27 @@
+# Ayu Dark for Ghostty
+# Recovered from the inline palette this config used before commit 5641f37
+# (the Everforest switch). Background is the darker #06090D from that config.
+# Apply with: theme = ayu-dark
+background = #06090D
+foreground = #B3B1AD
+cursor-color = #FFB454
+cursor-text = #06090D
+selection-background = #1A3346
+selection-foreground = #F8F8F2
+
+palette = 0=#000306
+palette = 1=#FF3333
+palette = 2=#C2D94C
+palette = 3=#FFB454
+palette = 4=#59C2FF
+palette = 5=#D2A6FF
+palette = 6=#95E6CB
+palette = 7=#B3B1AD
+palette = 8=#3D424D
+palette = 9=#FF6666
+palette = 10=#D8EC63
+palette = 11=#FFD173
+palette = 12=#73CCFF
+palette = 13=#E0B8FF
+palette = 14=#B5F0DE
+palette = 15=#F8F8F2
