@@ -3,8 +3,8 @@
 #  Apearance
 # -----------------
 
-# Color Scheme (Gruvbox Dark Hard; Everforest themes also in themes/)
-theme = gruvbox-dark-hard
+# Color Scheme (Ayu Dark; Gruvbox and Everforest themes also in themes/)
+theme = ayu-dark
 
 # Font
 font-family = "Hack Nerd Font Mono"
