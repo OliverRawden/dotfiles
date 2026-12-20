@@ -1,0 +1,50 @@
+# Ara configuration (example). Copy to ~/.config/ara/config (or /etc/ara/config for the
+# systemd service, passed with --config). This file holds NO secrets: API keys come from the
+# environment variable named in api_key_env.
+
+[ara]
+# conversation = main         # default conversation for front ends that don't name one
+# history_messages = 30       # earlier messages included in each prompt
+# facts_in_prompt = 20        # remembered facts included in each prompt
+# zone = Europe/London
+# prompt =                    # replaces Ara's built-in base prompt (one line); the persona lives in actld
+
+[provider]
+# One provider at a time. kind = openai_compatible covers Grok and local servers; kind = claude is Anthropic.
+kind = cli
+cli = claude
+model = sonnet
+
+# Grok (xAI):
+# name = grok
+# base_url = https://api.x.ai/v1
+# model = <model id from https://docs.x.ai/models>
+# api_key_env = XAI_API_KEY
+
+# Local model with llama.cpp's llama-server (or Ollama's /v1), no key, no network:
+# name = local
+# base_url = http://127.0.0.1:8080/v1
+# model = <whatever the server reports at /v1/models>
+
+# Claude (Anthropic). Sends conversations to Anthropic's API. Refusals fall back server-side to another
+# Claude model. Without api_key_env the SDK uses $ANTHROPIC_API_KEY or an `ant auth login` profile.
+# kind = claude
+# name = claude
+# model = claude-opus-5-5
+# api_key_env = ANTHROPIC_API_KEY
+# effort = low          # low | medium | high | xhigh | max; low suits chat and keeps replies quick
+
+# timeout_seconds = 120
+
+[actld]
+# Ara starts actld itself over stdio. Turn off to run with memory only.
+# enabled = true
+command = /Users/rawden/Applications/actld.app/Contents/MacOS/actld
+args = --stdio
+# timeout_seconds = 60
+
+[memory]
+# file = ~/.local/share/ara/memory.db     # default; $STATE_DIRECTORY/memory.db under systemd
+
+[socket]
+# path = $XDG_RUNTIME_DIR/ara/ara.sock    # default; /run/ara/ara.sock for the systemd service
