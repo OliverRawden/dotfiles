@@ -125,5 +125,13 @@ lima-x11() {
 }
 
 
-# Command-line colours. Must stay last: the highlighter wraps the line editor.
-[ -f "$ZDOTDIR/gruvbox-dark-hard.zsh" ] && source "$ZDOTDIR/gruvbox-dark-hard.zsh"
+# Command-line colours: gruvbox or ayu-dark (files in $ZDOTDIR/themes).
+# Must stay last: the highlighter wraps the line editor.
+SHELL_THEME=ayu-dark
+[ -f "$ZDOTDIR/themes/$SHELL_THEME.zsh" ] && source "$ZDOTDIR/themes/$SHELL_THEME.zsh"
+
+ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets)
+export ZSH_HIGHLIGHT_HIGHLIGHTERS_DIR=/opt/homebrew/share/zsh-syntax-highlighting/highlighters
+if [ -f /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]; then
+  source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+fi

@@ -1,5 +1,5 @@
-# Gruvbox Dark Hard command colours. Same map as ../fish/conf.d/gruvbox-dark-hard.fish.
-# This file must be sourced last so the highlighter wraps the line editor.
+# Gruvbox Dark Hard command colours. Same map as ../../fish/colours/gruvbox.fish.
+# Chosen by SHELL_THEME in ../.zshrc.
 
 # Grey suggestions, matching fish_color_autosuggestion.
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#928374'
@@ -44,10 +44,3 @@ ZSH_HIGHLIGHT_STYLES[bracket-level-3]='fg=#D3869B'
 ZSH_HIGHLIGHT_STYLES[bracket-level-4]='fg=#FABD2F'
 ZSH_HIGHLIGHT_STYLES[bracket-error]='fg=#FB4934'
 ZSH_HIGHLIGHT_STYLES[cursor-matchingbracket]='fg=#FABD2F,bold'
-
-ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets)
-export ZSH_HIGHLIGHT_HIGHLIGHTERS_DIR=/opt/homebrew/share/zsh-syntax-highlighting/highlighters
-
-if [ -f /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]; then
-  source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-fi
