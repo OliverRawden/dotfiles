@@ -10,6 +10,7 @@ chezmoi/
 .DS_Store
 **/.DS_Store
 *.bak
+*.bak-*
 *.log
 **/node_modules/
 raycast/
@@ -39,5 +40,6 @@ flutter/
 
 # Added 16/12/2026: keep personal network details out of this public repo
 certs/
-cctld/config
+actld/config
+ara/env
 *.ayu-backup
