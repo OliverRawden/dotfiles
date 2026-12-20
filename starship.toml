@@ -30,9 +30,11 @@ $time\
 [ ](fg:color_time)\
 $line_break$character"""
 
-palette = 'gruvbox_dark_hard'
+# Theme: set palette to one of the [palettes.*] tables below
+# (gruvbox, ayu_dark). Every module uses the same color_* slots.
+palette = 'ayu_dark'
 
-[palettes.gruvbox_dark_hard]
+[palettes.gruvbox]
 # Gruvbox Dark Hard, morhetz/gruvbox
 color_user = '#FE8019'      # bright orange
 color_on_accent = '#1D2021' # bg0_h
@@ -48,6 +50,23 @@ color_green = '#B8BB26'
 color_red = '#FB4934'
 color_purple = '#D3869B'
 color_yellow = '#FABD2F'
+
+[palettes.ayu_dark]
+# Ayu Dark, matches ghostty/themes/ayu-dark
+color_user = '#FF8F40'      # orange
+color_on_accent = '#06090D' # bg
+color_dir = '#FFB454'       # yellow
+color_git = '#95E6CB'       # aqua
+color_fg_dark = '#06090D'   # bg
+color_lang = '#253340'      # selection
+color_fg0 = '#B3B1AD'       # fg
+color_tools = '#1A1F29'     # panel
+color_time = '#0F131A'      # line
+color_grey = '#828C99'      # comment
+color_green = '#C2D94C'
+color_red = '#FF3333'
+color_purple = '#D2A6FF'
+color_yellow = '#FFB454'
 
 [os]
 disabled = false
