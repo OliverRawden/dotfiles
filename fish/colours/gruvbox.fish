@@ -1,4 +1,4 @@
-# Gruvbox Dark Hard — matches ~/.config/starship.toml and the Ghostty theme.
+# Gruvbox Dark Hard. Chosen by shell_theme in ../conf.d/theme.fish.
 
 set -g fish_color_normal         EBDBB2
 set -g fish_color_command        83A598
@@ -22,7 +22,7 @@ set -g fish_color_host           83A598
 set -g fish_color_host_remote    B8BB26
 set -g fish_color_status         FB4934
 set -g fish_color_cancel         FB4934 --reverse
-set -g fish_color_search_match   --background=1F2430
+set -g fish_color_search_match   --background=3C3836
 set -g fish_color_history_current --bold
 set -g fish_color_match          83A598 --underline
 
@@ -34,4 +34,4 @@ set -g fish_pager_color_selected_background   --background=504945
 set -g fish_pager_color_selected_prefix       FABD2F --bold
 set -g fish_pager_color_selected_completion   EBDBB2
 set -g fish_pager_color_selected_description  8EC07C
-set -g fish_pager_color_secondary_background  --background=1A1F29
+set -g fish_pager_color_secondary_background  --background=32302F
